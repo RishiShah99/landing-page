@@ -128,8 +128,24 @@
     opacity: 0.8;
 }
 
+.about-aside {
+    margin-top: 22px;
+    font-size: var(--fs-secondary);
+    color: var(--ink-muted);
+}
+
+.about-aside a {
+    color: var(--ink);
+    text-decoration: underline;
+    text-decoration-color: var(--rule-strong);
+    text-underline-offset: 3px;
+    transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+.about-aside a:hover { color: var(--accent); text-decoration-color: var(--accent); }
+
 /* ============================================
-   SECTION TABS (Projects / Experience / Papers)
+   SECTION TABS (Projects / Experience / Papers / Film)
    ============================================ */
 
 .section-tabs {
@@ -242,7 +258,7 @@
     display: grid;
     grid-template-columns: 156px 1fr;
     column-gap: 40px;
-    padding-bottom: 44px;
+    padding-bottom: 30px;
 }
 
 .timeline-entry:last-child { padding-bottom: 8px; }
@@ -303,7 +319,7 @@
 .timeline-org {
     font-size: var(--fs-meta);
     color: var(--ink-muted);
-    margin: 1px 0 10px;
+    margin: 1px 0 4px;
 }
 
 .timeline-body p {
@@ -312,15 +328,12 @@
     color: var(--ink-muted);
 }
 
-.timeline-points {
-    list-style: none;
-    margin-top: 10px;
-}
+.timeline-points { list-style: none; }
 
 .timeline-points li {
     position: relative;
     padding-left: 18px;
-    margin: 6px 0;
+    margin: 7px 0;
     font-size: var(--fs-secondary);
     line-height: 1.6;
     color: var(--ink-muted);
@@ -329,13 +342,73 @@
 .timeline-points li::before {
     content: "";
     position: absolute;
-    left: 2px;
+    left: 1px;
     top: 0.7em;
-    width: 4px;
-    height: 4px;
-    background: var(--rule-strong);
+    width: 5px;
+    height: 5px;
     border-radius: 50%;
+    background: var(--rule-strong);
 }
+
+/* ============================================
+   FILM TAB (a preview; the full set lives on /film/)
+   ============================================ */
+
+.film-intro {
+    font-size: var(--fs-secondary);
+    color: var(--ink-muted);
+    margin-bottom: 20px;
+}
+
+.film-frame {
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 8px;
+    background: var(--paper-sunk);
+    box-shadow: var(--hairline);
+}
+
+.film-frame video,
+.film-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.film-lead figcaption,
+.film-cell span {
+    display: block;
+    font-size: var(--fs-meta);
+    color: var(--ink-faint);
+    margin-top: 8px;
+}
+
+.film-lead .sep { margin: 0 7px; color: var(--rule-strong); }
+
+.film-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.film-cell { color: inherit; text-decoration: none; }
+.film-cell .film-frame { aspect-ratio: 4 / 5; }
+.film-cell:hover span { color: var(--accent); }
+
+.film-more {
+    display: inline-block;
+    margin-top: 28px;
+    font-size: var(--fs-secondary);
+    color: var(--ink);
+    text-decoration: underline;
+    text-decoration-color: var(--rule-strong);
+    text-underline-offset: 3px;
+    transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+.film-more:hover { color: var(--accent); text-decoration-color: var(--accent); }
 
 /* ============================================
    PAPERS

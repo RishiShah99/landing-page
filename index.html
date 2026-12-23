@@ -42,9 +42,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="base.css?v=20261024b">
-    <link rel="stylesheet" href="style.css?v=20261024b">
+    <link rel="stylesheet" href="style.css?v=20261222g">
     <script defer src="https://kit.fontawesome.com/17ea408dcc.js" crossorigin="anonymous"></script>
     <script defer src="shared.js"></script>
+    <script defer src="film.js?v=20261222c"></script>
 </head>
 <body>
     <div class="container">
@@ -81,75 +82,77 @@
                 <li>Trained the supervised and reasoning layers of a labor-prediction model at E3A Healthcare that outperforms the clinical SOTA by 3x.</li>
                 <li>Worked with Ford, MathWorks, and Dana at the McMaster Automotive Resource Centre on ML for battery optimization in their products, cutting battery voltage-model error by 84%.</li>
             </ul>
+            <p class="about-aside">Away from the desk, I travel and film. <a href="#film">See the film &rarr;</a></p>
         </section>
 
-        <!-- Portfolio: Projects / Experience / Papers -->
+        <!-- Portfolio: Projects / Experience / Papers / Film -->
         <section id="portfolio" class="section reveal" style="--i: 2">
             <div class="section-tabs" role="tablist" aria-label="Portfolio sections">
                 <button class="tab active" data-tab="projects" role="tab" aria-selected="true">Projects</button>
                 <button class="tab" data-tab="experience" role="tab" aria-selected="false">Experience</button>
                 <button class="tab" data-tab="papers" role="tab" aria-selected="false">Papers</button>
+                <button class="tab" data-tab="film" role="tab" aria-selected="false">Film</button>
             </div>
 
             <div id="panel-projects" class="tab-panel active" role="tabpanel">
                 <div class="work-grid">
                     <a class="work" href="projects/lethe.html">
-                        <div class="work-media"><img src="images/project-12.jpg" alt="Lethe" loading="lazy" decoding="async"></div>
+                        <div class="work-media"><img src="images/thumbs/lethe.jpg?v=8" alt="Close-up of an Nvidia GPU die in black and white" loading="lazy" decoding="async"></div>
                         <h3>Lethe<span class="work-year">2026</span></h3>
                         <p>KernelBench's original correctness test passes 1,487 AI-written GPU kernels that Lethe's verifier flags as wrong. Also wrote the first native Blackwell (tcgen05) training backward for the linear-attention family.</p>
                     </a>
                     <a class="work" href="projects/rdr.html">
-                        <div class="work-media"><img src="images/project-13.jpg" alt="RDR" loading="lazy" decoding="async"></div>
+                        <div class="work-media"><img src="images/thumbs/rdr.jpg?v=4" alt="Cloud vortices seen from orbit" loading="lazy" decoding="async"></div>
                         <h3>RDR<span class="work-year">2026</span></h3>
                         <p>One loss term nearly doubles a world model's valid prediction time, with zero added parameters.</p>
                     </a>
                     <a class="work" href="projects/cgm-on-chip.html">
-                        <div class="work-media"><img src="images/project-10.jpg" alt="CGM-on-Chip" loading="lazy" decoding="async"></div>
+                        <div class="work-media"><img src="images/thumbs/cgm-on-chip.jpg?v=5" alt="A glucose trace turning red as the model predicts a low before it happens" loading="lazy" decoding="async"></div>
                         <h3>CGM-on-Chip<span class="work-year">2026</span></h3>
                         <p>Predicts hypoglycemia 60 minutes ahead on a $4 chip, built from scratch in C++17.</p>
                     </a>
                     <a class="work" href="projects/from-pixels-to-precision.html">
-                        <div class="work-media"><img src="images/project-1.png" alt="From Pixels to Precision" loading="lazy" decoding="async"></div>
+                        <div class="work-media"><img src="images/thumbs/from-pixels-to-precision.jpg?v=5" alt="A surgical tool outlined by the model in an endoscope frame" loading="lazy" decoding="async"></div>
                         <h3>From Pixels to Precision<span class="work-year">2023</span></h3>
                         <p>Surgical-vision AI built with Synaptive Medical that segments surgical tools at 95% accuracy.</p>
                     </a>
                     <a class="work" href="projects/adversarial-robustness.html">
-                        <div class="work-media"><img src="images/project-2.png" alt="Adversarial Robustness" loading="lazy" decoding="async"></div>
+                        <div class="work-media"><img src="images/thumbs/adversarial-robustness.jpg?v=4" alt="Close-up of an eye in black and white" loading="lazy" decoding="async"></div>
                         <h3>Adversarial Robustness Research<span class="work-year">2025</span></h3>
                         <p>A bio-inspired vision model that beats MIT's CORNet-S on adversarial robustness, with no adversarial training.</p>
                     </a>
                     <a class="work" href="projects/sentinel.html">
-                        <div class="work-media"><img src="images/project-8.png" alt="Sentinel" loading="lazy" decoding="async"></div>
+                        <div class="work-media"><img src="images/thumbs/sentinel.jpg?v=4" alt="An ESP32 chip on a circuit board" loading="lazy" decoding="async"></div>
                         <h3>Sentinel<span class="work-year">2025</span></h3>
                         <p>Catches Arduino and ESP32 hardware bugs as you type; 1.2K installs and Best Developer Tool at Hack Western 12.</p>
                     </a>
                     <a class="work" href="projects/adaptvr.html">
-                        <div class="work-media"><img src="images/project-11.jpg" alt="AdaptVR" loading="lazy" decoding="async"></div>
+                        <div class="work-media"><img src="images/thumbs/adaptvr.jpg?v=4" alt="The player's hands inside the AdaptVR garden" loading="lazy" decoding="async"></div>
                         <h3>AdaptVR<span class="work-year">2026</span></h3>
                         <p>Muscular dystrophy rehab on Meta Quest 2, with 26-joint hand tracking inside a World Labs Marble world.</p>
                     </a>
                     <a class="work" href="projects/monkey-see-monkey-do.html">
-                        <div class="work-media"><img src="images/project-7.jpg" alt="Adaptive Learning Robot" loading="lazy" decoding="async"></div>
+                        <div class="work-media"><img src="images/thumbs/monkey-see-monkey-do.jpg?v=4" alt="The hackathon robot on a table beside a rubber duck" loading="lazy" decoding="async"></div>
                         <h3>Adaptive Learning Robot<span class="work-year">2025</span></h3>
                         <p>Robot arms that learn new skills from plain-English instructions, Top 32 of 256 at Hack the North.</p>
                     </a>
                     <a class="work" href="projects/zephyr-ai.html">
-                        <div class="work-media"><img src="images/project-5.png" alt="Zephyr" loading="lazy" decoding="async"></div>
+                        <div class="work-media"><img src="images/thumbs/zephyr-ai.jpg?v=4" alt="A laptop keyboard in low light" loading="lazy" decoding="async"></div>
                         <h3>Zephyr AI Assistant<span class="work-year">2024</span></h3>
                         <p>A hotkey voice assistant on Llama 3.1 that runs Spotify, calendar, weather and news.</p>
                     </a>
                     <a class="work" href="projects/dermai.html">
-                        <div class="work-media"><img src="images/project-6.jpg" alt="DermAI" loading="lazy" decoding="async"></div>
+                        <div class="work-media"><img src="images/thumbs/dermai.jpg?v=4" alt="Three dermoscopy images of skin lesions" loading="lazy" decoding="async"></div>
                         <h3>DermAI Medical Assistant<span class="work-year">2024</span></h3>
                         <p>Triages skin conditions with a DenseNet121 trained on 19,000+ DermNet images.</p>
                     </a>
                     <a class="work" href="projects/surgical-tool-ar.html">
-                        <div class="work-media"><img src="images/project-9.png" alt="SurgicalToolAR" loading="lazy" decoding="async"></div>
+                        <div class="work-media"><img src="images/thumbs/surgical-tool-ar.jpg?v=6" alt="The AR brain model and tracked tool, with the app reading Safe, 35.3 mm" loading="lazy" decoding="async"></div>
                         <h3>SurgicalToolAR<span class="work-year">2024</span></h3>
                         <p>AR that tracks a surgical probe against a brain model and warns as it nears tissue.</p>
                     </a>
                     <a class="work" href="projects/gesture-arm.html">
-                        <div class="work-media"><img src="images/project-3.jpg" alt="Gesture Controlled Robotic Arm" loading="lazy" decoding="async"></div>
+                        <div class="work-media"><img src="images/thumbs/gesture-arm.jpg?v=4" alt="The robotic hand with its fingers open" loading="lazy" decoding="async"></div>
                         <h3>Gesture Controlled Robotic Arm<span class="work-year">2024</span></h3>
                         <p>A 6-DOF robotic arm that mirrors hand gestures in real time.</p>
                     </a>
@@ -158,25 +161,29 @@
 
             <div id="panel-experience" class="tab-panel" role="tabpanel">
                 <div class="timeline">
-                    <div class="timeline-entry current">
-                        <div class="timeline-date">May &ndash; Aug 2026<span class="loc">Shenzhen, China</span></div>
+                    <div class="timeline-entry">
+                        <div class="timeline-date">Oct 2025 &ndash; Dec 2026<span class="loc">Hamilton, ON</span></div>
                         <div class="timeline-body">
-                            <h3 class="timeline-role">Machine Learning Engineer</h3>
-                            <div class="timeline-org">E3A Healthcare</div>
-                            <p>Led the supervised layer and set the architecture direction of a longitudinal model that reads at-home fetal monitoring and returns a full posterior over days until delivery. The model predicts term delivery to within 3 days against 11 days for the clinical SOTA, and halves the obstetric calendar's preterm MAE.</p>
+                            <h3 class="timeline-role">Research Engineer</h3>
+                            <div class="timeline-org">McMaster Automotive Resource Centre (MARC)</div>
                             <ul class="timeline-points">
-                                <li>Authored the first design of the cohort mixture-of-experts and its learned gate, and originated the sub-agent architecture now on the model's roadmap.</li>
-                                <li>Built the reasoning layer and the coupled-likelihood objective behind the preterm win, 2.02 days better with the same sign on all ten seeds.</li>
-                                <li>Wrote the evaluation methodology the project now runs on, and put GPU compute in every engineer's hands by automating multi-region GPU cluster provisioning on GCP.</li>
+                                <li>Worked directly with MathWorks, in a research collaboration with Ford and Dana, on a physics and LSTM battery model that cuts voltage error 84% and runs in real time in Simulink.</li>
+                                <li>Built the sandbox and eval tooling for teams of AI agents that do battery research: isolated Docker runs, full tracing, cost budgets, and hidden-test grading.</li>
+                                <li>Built a physics-informed neural network (PINN) that models heat flow through a 6-cell EV battery module.</li>
                             </ul>
                         </div>
                     </div>
                     <div class="timeline-entry">
-                        <div class="timeline-date">Oct 2025 &ndash; Apr 2026<span class="loc">Hamilton, ON</span></div>
+                        <div class="timeline-date">May &ndash; Aug 2026<span class="loc">Shenzhen, China</span></div>
                         <div class="timeline-body">
-                            <h3 class="timeline-role">Research Engineer</h3>
-                            <div class="timeline-org">McMaster Automotive Resource Centre (MARC)</div>
-                            <p>Worked with Ford, MathWorks, and Dana on ML for battery optimization in their products. Cut battery voltage-model error 84% (12.82 mV to 2.03 mV RMSE) with a physics + LSTM hybrid, then carried it through ONNX to MATLAB and Simulink with machine-precision parity. Co-authoring a paper on agentic-AI-accelerated state-of-charge estimation built on a from-scratch EKF and SVSF.</p>
+                            <h3 class="timeline-role">Machine Learning Engineer</h3>
+                            <div class="timeline-org">E3A Healthcare</div>
+                            <ul class="timeline-points">
+                                <li>Set the architecture and ran pre-training for the flagship labor-prediction model, which dates term deliveries to within 3 days, 3x better than the clinical SOTA.</li>
+                                <li>Designed its mixture of experts, with a learned gate between term and preterm specialists and quantile heads for calibrated uncertainty.</li>
+                                <li>Built the supervised layer that halved preterm error, and the reasoning layer that explains each prediction.</li>
+                                <li>Automated multi-node GPU clusters on Google Cloud (B200 and H100), so any engineer could launch training on demand.</li>
+                            </ul>
                         </div>
                     </div>
                     <div class="timeline-entry">
@@ -184,7 +191,7 @@
                         <div class="timeline-body">
                             <h3 class="timeline-role">Machine Learning Researcher</h3>
                             <div class="timeline-org">Western University, Vision &amp; Robotics Lab</div>
-                            <p>Designed a biologically inspired recurrent vision model that reached 97.82% adversarial accuracy on MNIST without a single adversarial training example, outperforming MIT's CORNet-S by 12 points across MNIST, CIFAR-100, and ImageNet100.</p>
+                            <p>Built a bio-inspired vision model that beats MIT's CORNet-S by 12 points in adversarial accuracy, with no adversarial training.</p>
                         </div>
                     </div>
                     <div class="timeline-entry">
@@ -192,7 +199,7 @@
                         <div class="timeline-body">
                             <h3 class="timeline-role">Student Researcher, Medical Imaging</h3>
                             <div class="timeline-org">Robarts Research Institute</div>
-                            <p>Partnered with Synaptive Medical on surgical-vision AI: a U-Net at 95% DICE and sub-0.12 s per frame on live operating-room footage, plus a marker-based AR guidance prototype.</p>
+                            <p>Built surgical-vision AI with Synaptive Medical that segments tools at 95% DICE on live operating-room footage.</p>
                         </div>
                     </div>
                 </div>
@@ -214,6 +221,29 @@
                     </p>
                 </article>
             </div>
+
+            <div id="panel-film" class="tab-panel" role="tabpanel">
+                <p class="film-intro">Off the clock I travel and film. I shoot and color grade the footage myself.</p>
+                <figure class="film-lead">
+                    <div class="film-frame"><video data-inview muted playsinline loop preload="none" poster="images/film/shenzhen.jpg" aria-label="Shenzhen at night, a one-minute film"><source src="images/film/shenzhen.mp4" type="video/mp4"></video></div>
+                    <figcaption>Shenzhen, after dark<span class="sep">&middot;</span>June 2026</figcaption>
+                </figure>
+                <div class="film-row">
+                    <a class="film-cell" href="film/#yading">
+                        <div class="film-frame"><video data-inview muted playsinline loop preload="none" poster="images/film/mt-peak.jpg" aria-label="A granite peak above a meadow"><source src="images/film/mt-peak.mp4" type="video/mp4"></video></div>
+                        <span>Yading</span>
+                    </a>
+                    <a class="film-cell" href="film/#photographs">
+                        <div class="film-frame"><img src="images/film/photos/shenzhen-dusk.jpg" alt="Shenzhen's civic centre and skyline at dusk" loading="lazy" decoding="async"></div>
+                        <span>Shenzhen</span>
+                    </a>
+                    <a class="film-cell" href="film/#shenzhen">
+                        <div class="film-frame"><video data-inview muted playsinline loop preload="none" poster="images/film/sz-robots.jpg" aria-label="A coffee bar run by robot arms"><source src="images/film/sz-robots.mp4" type="video/mp4"></video></div>
+                        <span>Robot coffee</span>
+                    </a>
+                </div>
+                <a class="film-more" href="film/">All film and photographs &rarr;</a>
+            </div>
         </section>
 
         <footer class="copyright">
@@ -222,9 +252,9 @@
     </div>
 
     <script>
-        // Project tiles are real links (middle-click and new-tab still work);
+        // Project tiles and film links are real links (middle-click and new-tab still work);
         // a plain click goes through the paper fade in shared.js.
-        document.querySelectorAll('a.work').forEach(tile => {
+        document.querySelectorAll('a.work, a.film-cell, a.film-more').forEach(tile => {
             tile.addEventListener('click', e => {
                 if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
                 e.preventDefault();
@@ -232,8 +262,8 @@
             });
         });
 
-        // Portfolio tabs: Projects / Experience / Papers.
-        // Hash deep-links (#projects, #experience, #papers) select the tab on load.
+        // Portfolio tabs: Projects / Experience / Papers / Film.
+        // Hash deep-links (#projects, #experience, #papers, #film) select the tab on load.
         const tabs = document.querySelectorAll('.section-tabs .tab');
         const panels = document.querySelectorAll('.tab-panel');
         function activateTab(name, updateHash) {
@@ -246,8 +276,13 @@
             if (updateHash) history.replaceState(null, '', '#' + name);
         }
         tabs.forEach(t => t.addEventListener('click', () => activateTab(t.dataset.tab, true)));
+        document.querySelector('.about-aside a').addEventListener('click', e => {
+            e.preventDefault();
+            activateTab('film', true);
+            document.getElementById('portfolio').scrollIntoView({ behavior: 'smooth' });
+        });
         const initialTab = location.hash.slice(1);
-        if (['projects', 'experience', 'papers'].includes(initialTab)) activateTab(initialTab, false);
+        if (['projects', 'experience', 'papers', 'film'].includes(initialTab)) activateTab(initialTab, false);
     </script>
 </body>
 </html>
