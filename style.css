@@ -458,8 +458,8 @@
    ============================================ */
 
 .copyright {
-    margin-top: var(--section-gap);
-    padding: 24px 0 56px;
+    margin-top: 40px;
+    padding: 20px 0 40px;
     border-top: 1px solid var(--rule);
     font-size: var(--fs-meta);
     color: var(--ink-faint);
