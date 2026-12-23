@@ -7,7 +7,7 @@
 .container.film {
     max-width: calc(1040px + 2 * var(--gutter));
     padding-top: 56px;
-    padding-bottom: 96px;
+    padding-bottom: 40px;
 }
 
 .film-head { max-width: var(--col-max); margin-bottom: 56px; }
@@ -39,6 +39,7 @@ h1.title {
    ============================================ */
 
 .trip { margin-bottom: 88px; scroll-margin-top: 32px; }
+#photographs { margin-bottom: 30px; }
 
 .trip-head {
     display: flex;
@@ -125,7 +126,7 @@ h1.title {
 }
 
 .copyright {
-    padding-top: 24px;
+    padding-top: 20px;
     border-top: 1px solid var(--rule);
     font-size: var(--fs-meta);
     color: var(--ink-faint);
