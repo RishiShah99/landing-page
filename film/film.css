@@ -1,0 +1,186 @@
+/* ============================================
+   FILM PAGE: a wider frame for footage and photographs.
+   Type, colour and spacing tokens come from ../base.css;
+   this file never sets a font family or a size off the scale.
+   ============================================ */
+
+.container.film {
+    max-width: calc(1040px + 2 * var(--gutter));
+    padding-top: 56px;
+    padding-bottom: 96px;
+}
+
+.film-head { max-width: var(--col-max); margin-bottom: 56px; }
+
+.back-link {
+    font-size: var(--fs-meta);
+    color: var(--ink-muted);
+    text-decoration: none;
+    transition: color 0.15s ease;
+}
+
+.back-link:hover { color: var(--accent); }
+
+h1.title {
+    font-size: var(--fs-title);
+    line-height: 1.16;
+    letter-spacing: -0.012em;
+    margin: 56px 0 16px;
+}
+
+.subtitle {
+    font-size: var(--fs-lead);
+    line-height: 1.6;
+    color: var(--ink-muted);
+}
+
+/* ============================================
+   A TRIP: heading, the cut, then its clips
+   ============================================ */
+
+.trip { margin-bottom: 88px; scroll-margin-top: 32px; }
+
+.trip-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.trip-head h2 {
+    font-size: var(--fs-h2);
+    line-height: 1.3;
+    letter-spacing: -0.005em;
+}
+
+.trip-head span { font-size: var(--fs-meta); color: var(--ink-faint); white-space: nowrap; }
+
+.frame {
+    overflow: hidden;
+    border-radius: 8px;
+    background: var(--paper-sunk);
+    box-shadow: var(--hairline);
+}
+
+.frame video,
+.frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.cut { aspect-ratio: 16 / 9; cursor: pointer; }
+.cut.scope { aspect-ratio: 1440 / 612; position: relative; }
+
+.sound {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    padding: 5px 12px;
+    border: 0;
+    border-radius: 999px;
+    background: rgba(20, 18, 14, 0.6);
+    color: #fff;
+    font: inherit;
+    font-size: var(--fs-meta);
+    text-decoration: none;
+}
+
+.sound:hover { background: rgba(20, 18, 14, 0.8); }
+
+.clip-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.clip-grid .frame { aspect-ratio: 16 / 9; cursor: pointer; }
+.clip-grid.scope .frame { aspect-ratio: 40 / 17; }
+
+/* ============================================
+   PHOTOGRAPHS: uncropped, in columns
+   ============================================ */
+
+.photo-wall { columns: 3; column-gap: 16px; }
+
+.photo-wall a {
+    display: block;
+    break-inside: avoid;
+    margin-bottom: 20px;
+    color: inherit;
+    text-decoration: none;
+}
+
+.photo-wall .frame img { height: auto; transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.photo-wall a:hover .frame img { transform: scale(1.025); }
+
+.photo-wall span {
+    display: block;
+    font-size: var(--fs-meta);
+    color: var(--ink-faint);
+    margin-top: 6px;
+}
+
+.copyright {
+    padding-top: 24px;
+    border-top: 1px solid var(--rule);
+    font-size: var(--fs-meta);
+    color: var(--ink-faint);
+}
+
+/* ============================================
+   PHOTO VIEWER (built by ../film.js)
+   ============================================ */
+
+.viewer {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    background: rgba(240, 239, 235, 0.97);
+}
+
+.viewer[hidden] { display: none; }
+
+.viewer figure { max-width: 100%; max-height: 100%; text-align: center; }
+
+.viewer img {
+    max-width: 100%;
+    max-height: calc(100vh - 120px);
+    border-radius: 6px;
+    box-shadow: var(--hairline);
+}
+
+.viewer figcaption { font-size: var(--fs-meta); color: var(--ink-muted); margin-top: 10px; }
+
+.viewer-close {
+    position: absolute;
+    top: 16px;
+    right: 24px;
+    font-family: inherit;
+    font-size: var(--fs-title);
+    line-height: 1;
+    color: var(--ink-muted);
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.viewer-close:hover { color: var(--accent); }
+
+@media (max-width: 768px) {
+    .clip-grid { grid-template-columns: repeat(2, 1fr); }
+    .photo-wall { columns: 2; }
+    .trip { margin-bottom: 64px; }
+}
+
+@media (max-width: 480px) {
+    .clip-grid { gap: 10px; }
+    .trip-head { flex-direction: column; gap: 2px; }
+}
